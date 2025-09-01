@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <h1>Meu Portfólio</h1>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Projetos</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main class="container">
+        <section class="intro">
+            <h2>Bem-vindo!</h2>
+            <p>Modelo simples de Portfólio. </p>
+        </section>
+
+
+        <section class="posts" aria-label="Lista de artigos ou projetos">
+            <article class="post">
+                <h3>Projeto ou Post 1</h3>
+                <p>descrição. <a href="#">Leia mais...</a></p>
+            </article>
+
+
+            <article class="post">
+                <h3>Projeto ou Post 2</h3>
+                <p>descrição. <a href="#">Leia mais...</a></p>
+            </article>
+
+
+            <article class="post">
+                <h3>Projeto ou Post 3</h3>
+                <p>descrição. <a href="#">Leia mais...</a></p>
+            </article>
+        </section>
+    </main>
+
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Portfólio</p>
+    </footer>
+
+
+    <script>
+        // Atualiza ano no rodapé
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
